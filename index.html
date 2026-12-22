@@ -30,7 +30,10 @@
     .btn-red { background: var(--red); border-color: var(--red); color: #fff; }
     .btn-red:hover { background: var(--red-d); }
     .btn-ghost { background: transparent; color: var(--ink); }
-    .facts { background: var(--bg2); border: 1px solid var(--line); padding: 24px; display: grid; gap: 14px; }
+    .facts { background: var(--bg2); border: 1px solid var(--line); overflow: hidden; }
+    .facts-photo { aspect-ratio: 16 / 9; background: #16181c; }
+    .facts-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .facts-body { padding: 18px 20px; display: grid; gap: 12px; }
     .fact { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); font-size: 0.92rem; }
     .fact:last-child { border-bottom: none; padding-bottom: 0; }
     .fact span { color: var(--muted); }
@@ -76,9 +79,12 @@
           </div>
         </div>
         <div class="facts">
-          <div class="fact"><span>Рейтинг Яндекс Карт</span><strong>4.7</strong></div>
-          <div class="fact"><span>Адрес</span><strong>пос. Нагорный, Дорожная 12Б</strong></div>
-          <div class="fact"><span>Телефон</span><strong><a href="tel:+79159993580">+7 (915) 999-35-80</a></strong></div>
+          <div class="facts-photo"><img src="assets/hero.jpg" alt="Матовый графитовый автомобиль в защитной плёнке и карбоне" /></div>
+          <div class="facts-body">
+            <div class="fact"><span>Рейтинг Яндекс Карт</span><strong>4.7</strong></div>
+            <div class="fact"><span>Адрес</span><strong>пос. Нагорный, Дорожная 12Б</strong></div>
+            <div class="fact"><span>Телефон</span><strong><a href="tel:+79159993580">+7 (915) 999-35-80</a></strong></div>
+          </div>
         </div>
       </div>
     </div>
@@ -110,7 +116,7 @@
       </div>
     </section>
   </main>
-  <footer><div class="wrap">ShineCrafters — детейлинг-студия, Ярославль, Дорожная 12Б</div></footer>
+  <footer><div class="wrap">ShineCrafters — детейлинг-студия, Ярославль, Дорожная 12Б. Иллюстративное фото на демо — при запуске заменим на ваши реальные работы.</div></footer>
   <div class="mobile-bar">
     <a class="btn btn-ghost" href="tel:+79159993580">Позвонить</a>
     <a class="btn btn-red" href="https://vk.com/shinecrafters" target="_blank" rel="noopener">ВКонтакте</a>
